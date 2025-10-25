@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+.env/
+.vscode/
+.idea/
+*.session
+*.jsonl
+*.log
+
+# System
+.DS_Store
+Thumbs.db
